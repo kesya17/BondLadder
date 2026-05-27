@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BondLadder.Console/BondLadder.Console.csproj" />
+    <Project Path="src/BondLadder.Core/BondLadder.Core.csproj" />
+    <Project Path="src/BondLadder.DataFetcher/BondLadder.DataFetcher.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/BondLadder.Tests/BondLadder.Tests.csproj" />
+  </Folder>
+</Solution>
